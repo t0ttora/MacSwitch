@@ -8,6 +8,12 @@ Aynı masadaki Windows ve Mac bilgisayarlar arasında **harici klavye ve fareyi 
 - Mac'in kendi klavyesi ve trackpad'i her zaman Mac'te çalışmaya devam eder.
 - Trafik yalnızca yerel ağdadır; şifreleme yoktur. Güvenilmeyen ortak ağlarda kullanma.
 
+## Ekran görüntüleri
+
+Mac menü çubuğu:
+
+![MacSwitch Mac menü çubuğu](docs/screenshots/macos-menu.png)
+
 ## Kurulum
 
 ### Mac
