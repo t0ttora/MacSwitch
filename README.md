@@ -28,6 +28,8 @@ Mac menü çubuğu (gerçek ekran görüntüsü):
 
 ## Kurulum
 
+**İndirme:** [Son sürüm (Releases)](https://github.com/t0ttora/MacSwitch/releases/latest) — Mac için `MacSwitch.dmg`, Windows için `MacSwitch.exe`.
+
 ### Mac
 
 1. `MacSwitch.dmg` dosyasını aç.
