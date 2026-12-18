@@ -1,0 +1,23 @@
+MacSwitch 1.2 — Mac tarafı
+==========================
+
+1. MacSwitch.app'i Applications klasörüne sürükle.
+2. Eski bir MacSwitch açıksa önce menü çubuğundan Çıkış yap.
+3. Applications içinden MacSwitch'i çalıştır. Menü çubuğunda karşılıklı oklar simgesi çıkar.
+4. İlk açılışta iki izin istenebilir:
+   - "MacSwitch'in bu bilgisayarı kontrol etmesine izin ver" (Erişilebilirlik)
+     Sistem Ayarları > Gizlilik ve Güvenlik > Erişilebilirlik bölümünden aç.
+   - Yerel ağ izni (Windows'u bulmak için) — İzin Ver.
+5. Windows bilgisayarda MacSwitch.exe çalışıyor ve iki bilgisayar aynı ağdaysa
+   birkaç saniye içinde otomatik bağlanır.
+
+Windows'ta Pause / Break tuşuna bastığında harici klavye ve fare Mac'e geçer;
+tekrar bastığında Windows'a döner. Kısayolu ve klavye düzenini Windows'taki
+MacSwitch penceresinden değiştirebilirsin.
+
+Not: Uygulamayı yeniden derlediysen veya değiştirdiysen macOS Erişilebilirlik
+iznini sıfırlayabilir. Sistem Ayarları'ndaki MacSwitch anahtarını kapatıp
+yeniden açman yeterlidir.
+
+Günlük dosyası: ~/Library/Logs/MacSwitch.log
+Menüdeki "Günlüğü Aç" ile ulaşabilirsin.

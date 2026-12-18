@@ -1,0 +1,8 @@
+.DS_Store
+build/
+dist/
+windows/icon.ico
+windows/rsrc_windows_*.syso
+assets/AppIcon.iconset/
+assets/icon_sizes/
+*.log
