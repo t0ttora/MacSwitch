@@ -12,13 +12,13 @@ Aynı masadaki Windows ve Mac bilgisayarlar arasında **harici klavye ve fareyi 
 
 [![MacSwitch tanıtım videosu](docs/media/poster.jpg)](docs/media/macswitch-demo.mp4)
 
-▶ **[Tanıtım filmini izle (30 sn, 1080p MP4)](docs/media/macswitch-demo.mp4)**
+▶ **[Tanıtım filmini izle (29 sn, 1080p60 MP4)](docs/media/macswitch-demo.mp4)**
 
 Kısa önizleme:
 
 ![MacSwitch demo](docs/media/preview.gif)
 
-Müzik: "Deliberate Thought" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ayrıntılar [docs/media/CREDITS.md](docs/media/CREDITS.md).
+Müzik: "Disco Medusae" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ayrıntılar [docs/media/CREDITS.md](docs/media/CREDITS.md).
 
 ## Ekran görüntüleri
 
