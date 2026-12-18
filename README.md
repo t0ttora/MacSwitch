@@ -8,9 +8,21 @@ Aynı masadaki Windows ve Mac bilgisayarlar arasında **harici klavye ve fareyi 
 - Mac'in kendi klavyesi ve trackpad'i her zaman Mac'te çalışmaya devam eder.
 - Trafik yalnızca yerel ağdadır; şifreleme yoktur. Güvenilmeyen ortak ağlarda kullanma.
 
+## Video
+
+[![MacSwitch tanıtım videosu](docs/media/poster.jpg)](docs/media/macswitch-demo.mp4)
+
+▶ **[Tanıtım filmini izle (30 sn, 1080p MP4)](docs/media/macswitch-demo.mp4)**
+
+Kısa önizleme:
+
+![MacSwitch demo](docs/media/preview.gif)
+
+Müzik: "Deliberate Thought" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — ayrıntılar [docs/media/CREDITS.md](docs/media/CREDITS.md).
+
 ## Ekran görüntüleri
 
-Mac menü çubuğu:
+Mac menü çubuğu (gerçek ekran görüntüsü):
 
 ![MacSwitch Mac menü çubuğu](docs/screenshots/macos-menu.png)
 
